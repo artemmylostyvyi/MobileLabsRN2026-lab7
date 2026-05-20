@@ -1,50 +1,183 @@
-# Welcome to your Expo app 👋
+# Лабораторна робота №7
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Тема
 
-## Get started
+Розробка e-commerce застосунку у React Native з використанням Redux Toolkit та Redux Persist.
 
-1. Install dependencies
+## Мета
 
-   ```bash
-   npm install
-   ```
+Опанувати принципи глобального керування станом у React Native застосунках за допомогою Redux Toolkit, а також реалізувати збереження даних між перезапусками застосунку через Redux Persist.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+# Запуск проєкту
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Встановлення залежностей
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Запуск Expo
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Після запуску необхідно відсканувати QR-код через Expo Go.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+# Реалізований функціонал
 
-Join our community of developers creating universal apps.
+## Каталог товарів
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+У застосунку реалізовано:
+
+- список товарів через FlatList;
+- картки товарів;
+- зображення;
+- назву;
+- ціну;
+- короткий опис;
+- перехід на сторінку деталей товару.
+
+---
+
+## Деталі товару
+
+Реалізовано:
+
+- динамічний маршрут `[id].jsx`;
+- відображення повної інформації про товар;
+- кнопку додавання товару до кошика.
+
+---
+
+## Кошик
+
+У застосунку реалізовано:
+
+- додавання товарів;
+- збільшення кількості товарів;
+- зменшення кількості товарів;
+- видалення товарів;
+- підрахунок загальної суми замовлення.
+
+---
+
+## Оформлення замовлення
+
+Реалізовано:
+
+- форму оформлення замовлення;
+- введення ПІБ;
+- введення email;
+- введення телефону;
+- введення адреси;
+- створення замовлення;
+- очищення кошика після оформлення.
+
+---
+
+## Історія замовлень
+
+Реалізовано:
+
+- список оформлених замовлень;
+- дату замовлення;
+- список товарів;
+- загальну суму замовлення.
+
+---
+
+## Redux Toolkit
+
+У проєкті реалізовано:
+
+- productsSlice;
+- cartSlice;
+- usersSlice;
+- ordersSlice;
+- централізоване керування глобальним станом.
+
+---
+
+## Redux Persist
+
+Реалізовано:
+
+- збереження кошика;
+- збереження історії замовлень;
+- збереження даних користувача;
+- автоматичне відновлення даних після перезапуску застосунку.
+
+---
+
+## Навігація
+
+У застосунку використано:
+
+- Expo Router;
+- Stack Navigation;
+- динамічні маршрути;
+- not-found screen.
+
+---
+
+# Використані технології
+
+- React Native
+- Expo
+- Expo Router
+- Redux Toolkit
+- React Redux
+- Redux Persist
+- AsyncStorage
+- FlatList
+
+---
+
+# Скріншоти роботи
+
+## Каталог товарів
+
+![Catalog Screen](./screenshots/catalog.jpg)
+
+---
+
+## Деталі товару
+
+![Details Screen](./screenshots/details.jpg)
+
+---
+
+## Кошик
+
+![Cart Screen](./screenshots/cart.jpg)
+
+---
+
+## Оформлення замовлення
+
+![Checkout Screen](./screenshots/checkout.jpg)
+
+---
+
+## Історія замовлень
+
+![Orders Screen](./screenshots/orders.jpg)
+
+---
+
+## Redux Persist
+
+![Persist Screen](./screenshots/persist.jpg)
+
+---
+
+## Not Found Screen
+
+![Not Found Screen](./screenshots/notfound.jpg)
+
+---

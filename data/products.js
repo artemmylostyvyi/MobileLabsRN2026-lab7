@@ -1,0 +1,42 @@
+export const products = [
+    {
+        id: '1',
+        name: 'Ноутбук Lenovo IdeaPad',
+        description: 'Ноутбук для навчання, роботи та програмування.',
+        fullDescription: 'Зручний ноутбук з хорошою продуктивністю для навчання, роботи з документами, програмування та перегляду мультимедіа.',
+        price: 24500,
+        image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853',
+    },
+    {
+        id: '2',
+        name: 'Смартфон Samsung Galaxy',
+        description: 'Сучасний смартфон з якісним екраном.',
+        fullDescription: 'Смартфон з якісним дисплеєм, хорошою камерою та достатньою продуктивністю для повсякденного використання.',
+        price: 18500,
+        image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9',
+    },
+    {
+        id: '3',
+        name: 'Навушники HyperX',
+        description: 'Ігрові навушники з мікрофоном.',
+        fullDescription: 'Зручні навушники для ігор, навчання та спілкування. Мають якісний звук та мікрофон.',
+        price: 3200,
+        image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e',
+    },
+    {
+        id: '4',
+        name: 'Миша Logitech',
+        description: 'Зручна комп’ютерна миша.',
+        fullDescription: 'Комп’ютерна миша для роботи, навчання та ігор. Має точний сенсор і комфортну форму.',
+        price: 1600,
+        image: 'https://images.unsplash.com/photo-1527864550417-7fd91fc51a46',
+    },
+    {
+        id: '5',
+        name: 'Монітор LG 24"',
+        description: 'Монітор для роботи та навчання.',
+        fullDescription: 'Монітор з діагоналлю 24 дюйми, який підходить для програмування, навчання та перегляду відео.',
+        price: 6200,
+        image: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf',
+    },
+];
